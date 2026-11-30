@@ -28,9 +28,9 @@ Not sure which one fits? Pick whatever feels closest — sorting it out is not y
 <!-- response-stats:start -->
 | Typical first reply | Typical time to a fix | Issues resolved |
 |:---:|:---:|:---:|
-| **10 hours** | **3 days** | **8 of 12** |
+| **10 hours** | **3 days** | **11 of 13** |
 
-<sub>Median over the last 12 months, across 12 issues. Updated automatically on 23 November 2026.</sub>
+<sub>Median over the last 12 months, across 13 issues. Updated automatically on 30 November 2026.</sub>
 <!-- response-stats:end -->
 
 Numbers are honest medians recalculated straight from this tracker every week — not a promise, but a
